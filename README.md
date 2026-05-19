@@ -195,6 +195,7 @@ All tests pass successfully:
 **TypeScript Tests**: 20/20 passing
 
 See test output screenshots in the submission.
+<img width="1364" height="1052" alt="Screenshot 2026-05-19 134118" src="https://github.com/user-attachments/assets/dc2beca5-9064-4a1b-ba38-f76bf61fe7af" />
 
 ## License
 
