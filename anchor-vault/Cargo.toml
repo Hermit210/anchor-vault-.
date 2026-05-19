@@ -1,0 +1,21 @@
+[package]
+name = "anchor-vault"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anchor-lang = "0.29"
+anchor-spl = "0.29"
+solana-program = "1.17"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[[test]]
+name = "vault"
+path = "tests/vault.rs"
+harness = false
+
+[dev-dependencies]
+litesvm = "0.1"
+solana-sdk = "1.17"
